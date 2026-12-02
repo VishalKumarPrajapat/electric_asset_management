@@ -117,7 +117,7 @@ export class USersController {
         let transaction: Transaction | null = null;
 
         try {
-            const { id } = req.params;
+            const { id } :any = req.params;
             const {
                 name,
                 user_name,
@@ -232,7 +232,7 @@ export class USersController {
     // DELETE
     Delete = async (req: Request, res: Response) => {
         try {
-            const { id } = req.params;
+            const { id } :any = req.params;
 
             const user: any = await UsersModel.findByPk(id);
 

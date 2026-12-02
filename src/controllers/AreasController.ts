@@ -119,7 +119,7 @@ export class AreasController {
     // AREA DETAILS BY ID
     Details = async (req: Request, res: Response) => {
         try {
-            const { id } = req.params;
+            const { id }:any = req.params;
 
             const area = await AreasModel.findByPk(id);
 
@@ -157,7 +157,7 @@ export class AreasController {
     // UPDATE AREA
     Update = async (req: Request, res: Response) => {
         try {
-            const { id } = req.params;
+            const { id }: any = req.params;
             const { office_id, name, description } = req.body;
 
             const area: any = await AreasModel.findByPk(id);
@@ -236,7 +236,7 @@ export class AreasController {
     // DELETE AREA
     Delete = async (req: Request, res: Response) => {
         try {
-            const { id } = req.params;
+            const { id }:any = req.params;
 
             const area = await AreasModel.findByPk(id);
 
